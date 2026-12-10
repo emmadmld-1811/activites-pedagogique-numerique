@@ -56,7 +56,7 @@ Pour finir, ce lien vous dirige vers les cartes à découpées pour le déroulem
 
 **Type d'activité :** Activité ludique de synthèse et de vérification des acquis déjà enseignés.
 
-Cette activité est un jeu de plateau à jouer en petit groupe de 4 à 5 élèves. 
+Cette activité est un jeu de plateau à jouer en petits groupes de 4 à 5 élèves. 
 
 Voici les liens qui vous dirigent vers le plateau, les pions qui peuvent être imprimer en 3D ainsi qu'un site pour avoir accès à un dé virtuel. 
 
