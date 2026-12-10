@@ -56,7 +56,10 @@ Pour finir, ce lien vous dirige vers les cartes à découpées pour le déroulem
 
 **Type d'activité :** Activité ludique de synthèse et de vérification des acquis déjà enseignés.
 
-Cette activité est un jeu de plateau 
+Cette activité est un jeu de plateau. 
+Voici le lien qui vous dirige vers le plateau, les pions qui peuvent être imprimer en 3D ainsi qu'un site pour avoir accès à un dé virtuel. 
+
+
 
 
 
