@@ -46,6 +46,19 @@ Pour finir, ce lien vous dirige vers les cartes à découpées pour le déroulem
 
 [📄Modifier le support élève et les cartes](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%201/Support%20complet%20-%20activit%C3%A9%201%20.drawio)
 
+### 02. Le grand réseau 
+
+**Objectif :** Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau et adresse IP.
+
+**Durée :** 50 minutes 
+
+**Public ciblé :** 1ère secondaire 
+
+**Type d'activité :** Activité ludique de synthèse et de vérification des acquis déjà enseignés.
+
+Cette activité est un jeu de plateau 
+
+
 
 
 
