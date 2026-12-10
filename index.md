@@ -62,7 +62,7 @@ Voici les liens qui vous dirigent vers le plateau, les pions qui peuvent être i
 
 [📄 Télécharger le plateau de jeu (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio.pdf)
 
-[📄 Modifier le plateau de jeu (Draw.io)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio)
+[📝 Modifier le plateau de jeu (Draw.io)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio)
 
 [📄 Télécharger les pions du jeu (STL)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/pions.stl)
 
