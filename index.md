@@ -68,6 +68,17 @@ Voici les liens qui vous dirigent vers le plateau, les pions qui peuvent être i
 
 [🎲 Accéder à l'outil de dés – La Digitale](https://ladigitale.dev/digitools/des/)
 
+Ensuite, vous trouverez ci-joint, les règles du jeu pour les élèves ainsi que le guide enseignant avec les attendus, le correctif, les règles,... 
+
+[📄 Télécharger le guide enseignant (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/Guide%20enseignant.pdf)
+
+[📝 Télécharger le guide enseignant - modifiable (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/Guide%20enseignant.odt)
+
+[📄 Télécharger les règles du jeu (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/R%C3%A8gle%20du%20jeu%20-%20Le%20grand%20r%C3%A9seau.pdf)
+
+[📝 Télécharger les règles du jeu – modifiable (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/R%C3%A8gle%20du%20jeu%20-%20Le%20grand%20r%C3%A9seau.odt)
+
+
 
 
 
