@@ -38,7 +38,7 @@ Afin que le jeu se déroule correctement, j'ai imaginé un guide enseignant avec
 
 Ensuite, en téléchargeant ce lien vous trouverez le support élève avec les différentes missions.
 
-[📄Télécharger le support élève et les cartes (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/raw/refs/heads/main/activit%C3%A9%201/Support%20%C3%A9l%C3%A8ve%20-%20activit%C3%A9%201%20.drawio.pdf)
+[📄Télécharger le support élève (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/raw/refs/heads/main/activit%C3%A9%201/Support%20%C3%A9l%C3%A8ve%20-%20activit%C3%A9%201%20.drawio.pdf)
 
 Pour finir, ce lien vous dirige vers les cartes à découpées pour le déroulement de l'activité. 
 
