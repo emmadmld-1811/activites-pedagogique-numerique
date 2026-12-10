@@ -56,8 +56,9 @@ Pour finir, ce lien vous dirige vers les cartes à découpées pour le déroulem
 
 **Type d'activité :** Activité ludique de synthèse et de vérification des acquis déjà enseignés.
 
-Cette activité est un jeu de plateau. 
-Voici le lien qui vous dirige vers le plateau, les pions qui peuvent être imprimer en 3D ainsi qu'un site pour avoir accès à un dé virtuel. 
+Cette activité est un jeu de plateau à jouer en petit groupe de 4 à 5 élèves. 
+
+Voici les liens qui vous dirigent vers le plateau, les pions qui peuvent être imprimer en 3D ainsi qu'un site pour avoir accès à un dé virtuel. 
 
 [📄 Télécharger le plateau de jeu (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio.pdf)
 
@@ -66,6 +67,7 @@ Voici le lien qui vous dirige vers le plateau, les pions qui peuvent être impri
 [📄 Télécharger les pions du jeu (STL)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/pions.stl)
 
 [🎲 Accéder à l'outil de dés – La Digitale](https://ladigitale.dev/digitools/des/)
+
 
 
 
