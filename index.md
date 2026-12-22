@@ -10,11 +10,10 @@ Je suis actuellement étudiante en bachelier section 3 pour devenir enseignante 
 
 Ce portfolio rassemble des exemples d’activités, leurs objectifs et les traces qui permettent d’en apprécier les résultats.
 
-**Public :** 5ème primaire à la 3ème secondaire
+**Public :** 6ème primaire à la 3ème secondaire
 
-**Domaine:** Informatique/numérique 
+**Domaine:** Informatique/numérique (FMTTN)
 
-**Format :** Présentiel 
 
 ## Activités pédagogiques 
 
@@ -90,7 +89,9 @@ Ensuite, vous trouverez ci-joint, les règles du jeu pour les élèves ainsi que
 **Type d'activité:** Activité de réinvestissement sur la création de contenu. 
 
 Cette activité porte sur la création de contenu. 
-Sur base d'une consigne donnée, il est demandé de réaliser une présentation sur une aventure vécue ayant pour objectif d'apprendre quelque chose aux autres. 
+
+Sur base d'une consigne donnée, il est demandé de réaliser une présentation sur une aventure vécue ayant pour objectif d'apprendre quelque chose aux autres.
+
 Voici le guide enseignant, qui explique plus précisément en quoi consiste l'activité ainsi que les consignes à faire part aux élèves. 
 
 [📄 Télécharger le guide enseignant – Mon expérience, une découverte à partager (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Guide%20enseignant.pdf)
@@ -108,8 +109,79 @@ Ensuite, vous pouvez également trouver ci-joint une grille d'évaluation adapt�
 [📝 Modifier la grille d'évaluation – Mon expérience, une découverte à partager (ODT)](https://github.com/emmadmld-1811/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Grille%20d'%C3%A9valuation.odt)
 
 
+### 04. Quel mot pour quelle situation ? 
+
+**Objectif:** À la fin de l'activité, l'élève sera capable d’associer une situation concrète au terme de sécurité numérique qui convient et de justifier son choix avec le vocabulaire approprié. 
+
+**Durée:** 50 minutes 
+
+**Public ciblé:** 6ème primaire 
+
+**Type d'actvité:** Activité de réinvestissement
+
+Cette activité demande d'être en disposition d'un appareil numérique car elle se déroule sur un site. 
+Voici le lien de l'activité :
+
+[🔗 Accéder à l'activité via TinyURL](https://tinyurl.com/ymmcy6w8)
+
+Ci-joint vous trouverez le guide enseignant ayant toutes les informations nécessaires pour accéder à l'activité, la modifier, les règles, le correctif,... 
+
+[📄 Télécharger le guide enseignant – Quel mot pour quelle situation ? (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/guide%20enseignant.pdf)
+
+[📝 Modifier le guide enseignant – Quel mot pour quelle situation ? (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/guide%20enseignant.odt)
+
+Ensuite, vous pouvez également trouver le correctif à donner aux élèves pouvant servir de trace. 
+
+[📄 Télécharger le correctif imprimable – Quel mot pour quelle situation ? (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/Correctif%20imprimable-%C3%A9l%C3%A8ve.pdf)
+
+[📝 Modifier le correctif imprimable – Quel mot pour quelle situation ? (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/Correctif%20imprimable-%C3%A9l%C3%A8ve.odt)
+
+
+### 05. Le grand quiz de l'intelligence artificielle 
+
+**Objectif:** À la fin de l’activité, les élèves seront capables de mobiliser les connaissances acquises durant le cours sur l’intelligence artificielle, de reconnaître et d’expliquer différentes notions liées à son fonctionnement, à ses techniques et à ses limites, ainsi que d’identifier certains enjeux liés à son utilisation. Ils seront également capables de justifier oralement leurs réponses à l’aide du vocabulaire vu au cours.
+
+**Durée:** 50 minutes 
+
+**Public ciblée:** 3ème secondaire 
+
+**Type d'activité:** Activité de réinvestissement 
+
+Cette activité porte principalement sur le sujet de l'intelligence artificielle. 
+Elle se déroule autour d'un buzzer virtuel, voici le lien pour y accéder. 
+
+[🔔 Accéder à Digibuzzer – Le grand quiz de l'IA](https://digibuzzer.app/)
+
+Ci-joint vous trouverez le guide enseignant ayant toutes les informations nécessaires pour accéder au déroulement de l'activité, les questions à poser, le correctif, les règles,... 
+
+[📄 Télécharger le guide enseignant – Le grand quiz de l'IA (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Guide%20enseignant.pdf)
+
+[📝 Modifier le guide enseignant – Le grand quiz de l'IA (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Guide%20enseignant.odt)
+
+Ensuite, voici le correctif, la trace à donner aux élèves afin de garder une trace de l'activité. 
+
+[📄 Télécharger le correctif élève – Le grand quiz de l'IA (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Correctif%20%C3%A9l%C3%A8ve.pdf)
+
+[📝 Modifier le correctif élève – Le grand quiz de l'IA (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Correctif%20%C3%A9l%C3%A8ve.odt)
+
+
+
+MERCI d'avoir parcourus l'ensemble de mes cinq activités. 
+
+
+**Autrice:** Emma Demeuldre
+
+**Licence:** Creative commons attribution – Pas d’utilisation commerciale - Partage dans les mêmes conditions 4.0 International (CC BY-NC-SA 4.0)
+
+Cette activité pédagogique peut être partagée et adaptée, à condition de citer son auteur, de mentionner les modifications éventuelles et de distribuer les adaptations sous la même licence sans usage commercial. 
+
+La licence complète est disponible à l’adresse suivante :
+
+[📜 Consulter la licence Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)
+
+
 
          
 
     
-    
+  
