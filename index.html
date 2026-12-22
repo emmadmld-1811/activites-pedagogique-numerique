@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Emma Demeuldre</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --cream: #f8f6ef;
+  --green: #526b58;
+  --green-light: #e4ebe1;
+  --blue: #e5eef2;
+  --terracotta: #bd765d;
+  --ink: #303b34;
+  --muted: #68736b;
+  --white: #fffefa;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 75px 20px 65px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, #e5eee4 0, transparent 28%),
+    radial-gradient(circle at 85% 75%, #f0dfd5 0, transparent 25%),
+    var(--cream);
+}
+
+.eyebrow {
+  color: var(--terracotta);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 12px 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(52px, 10vw, 100px);
+  line-height: 1.1;
+  letter-spacing: 3px;
+  color: var(--green);
+}
+
+.subtitle {
+  margin: 12px 0 22px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  color: var(--ink);
+}
+
+.author {
+  display: inline-block;
+  padding: 8px 22px;
+  border: 1px solid #a9b9a8;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 15px;
+  background: var(--white);
+  border-top: 1px solid #e8e5dc;
+  border-bottom: 1px solid #e8e5dc;
+}
+
+nav a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--terracotta); }
+
+main {
+  width: min(1050px, 90%);
+  margin: 65px auto;
+}
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: var(--green);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 75px;
+}
+
+.intro-text {
+  padding: 30px;
+  background: var(--blue);
+  border-radius: 18px;
+}
+
+.intro-text p { margin-bottom: 0; }
+
+.info {
+  display: grid;
+  gap: 12px;
+}
+
+.info-item {
+  padding: 16px 20px;
+  background: var(--white);
+  border-radius: 12px;
+  border-left: 4px solid var(--terracotta);
+}
+
+.info-item strong {
+  display: block;
+  color: var(--green);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.activities-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.activities-heading p {
+  color: var(--muted);
+}
+
+.activity {
+  position: relative;
+  margin: 25px 0;
+  padding: 30px 35px;
+  background: var(--white);
+  border: 1px solid #e8e5dc;
+  border-radius: 18px;
+  box-shadow: 0 7px 22px rgba(49, 62, 51, 0.045);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.activity:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(49, 62, 51, 0.09);
+}
+
+.activity:nth-of-type(even) {
+  border-top: 5px solid var(--blue);
+}
+
+.activity:nth-of-type(odd) {
+  border-top: 5px solid var(--green-light);
+}
+
+.activity-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.number {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: var(--green-light);
+  color: var(--green);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.activity h3 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  color: var(--green);
+  line-height: 1.3;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 15px 0;
+}
+
+.tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: var(--blue);
+  color: #49616b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.activity p { margin: 12px 0; }
+
+.activity strong { color: var(--green); }
+
+.resources {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #ece9e1;
+}
+
+.resources h4 {
+  margin: 0 0 12px;
+  color: var(--terracotta);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 12px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.links a {
+  display: inline-block;
+  padding: 9px 13px;
+  border-radius: 9px;
+  background: #f0f2ec;
+  color: var(--green);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .2s;
+}
+
+.links a:hover {
+  background: #dce7dc;
+}
+
+.links a.interactive {
+  background: #f3e5dc;
+  color: #92543f;
+}
+
+footer {
+  margin-top: 85px;
+  padding: 45px 20px;
+  text-align: center;
+  background: #e8ede5;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--green);
+  font-size: 28px;
+}
+
+footer p {
+  max-width: 650px;
+  margin: 12px auto;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer a { color: var(--green); }
+
+@media (max-width: 700px) {
+  .intro { grid-template-columns: 1fr; }
+  .activity { padding: 23px 20px; }
+  .activity h3 { font-size: 21px; }
+  nav { gap: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="eyebrow">Enseignement · Mathématiques · Numérique</div>
+  <h1>PORTFOLIO</h1>
+  <div class="subtitle">Didactique du numérique</div>
+  <div class="author">Demeuldre Emma</div>
+</header>
+
+<nav>
+  <a href="#apropos">À propos</a>
+  <a href="#activites">Mes activités</a>
+  <a href="#licence">Licence</a>
+</nav>
+
+<main>
+
+<section id="apropos" class="intro">
+  <div class="intro-text">
+    <h2 class="section-title">À propos</h2>
+    <p>
+      Je suis actuellement étudiante en bachelier, section 3,
+      pour devenir enseignante en mathématiques et en formation
+      numérique. Je souhaite accompagner les élèves de la 5e
+      primaire à la 3e secondaire dans leurs apprentissages.
+    </p>
+    <p>
+      Ce portfolio rassemble différentes activités pédagogiques,
+      leurs objectifs et les ressources nécessaires à leur mise
+      en œuvre en classe.
+    </p>
+  </div>
+
+  <div class="info">
+    <div class="info-item">
+      <strong>Public</strong>
+      De la 5e primaire à la 3e secondaire
+    </div>
+    <div class="info-item">
+      <strong>Domaine</strong>
+      Informatique et numérique (FMTTN)
+    </div>
+    <div class="info-item">
+      <strong>Format</strong>
+      Activités en présentiel
+    </div>
+  </div>
+</section>
+
+<section id="activites">
+  <div class="activities-heading">
+    <div class="eyebrow">Découvrir mon travail</div>
+    <h2 class="section-title">Mes activités pédagogiques</h2>
+    <p>Cinq activités conçues pour apprendre, manipuler et réinvestir les notions numériques.</p>
+  </div>
+
+  <article class="activity">
+    <div class="activity-top">
+      <div class="number">01</div>
+      <h3>Escape Game</h3>
+    </div>
+    <div class="tags">
+      <span class="tag">1re secondaire</span>
+      <span class="tag">45 à 60 minutes</span>
+      <span class="tag">Mémorisation et synthèse</span>
+    </div>
+    <p><strong>Objectif :</strong> Maîtriser le vocabulaire spécifique à l'informatique : hardware, software, système d'exploitation, mémoire vive, mémoire morte et logiciel.</p>
+    <p>Cette activité prend la forme d'un jeu d'évasion. Les élèves doivent réussir plusieurs missions afin de trouver un résultat final. Un guide enseignant reprend les attendus, les règles et le correctif.</p>
+    <div class="resources">
+      <h4>Les ressources</h4>
+      <div class="links">
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-/blob/main/activit%C3%A9%201/Guide%20enseignant%20-%20activit%C3%A9%201.pdf" target="_blank">📄 Guide enseignant PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/raw/refs/heads/main/activit%C3%A9%201/Guide%20enseignant%20-%20activit%C3%A9%201.odt" target="_blank">📝 Guide modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/raw/refs/heads/main/activit%C3%A9%201/Support%20%C3%A9l%C3%A8ve%20-%20activit%C3%A9%201%20.drawio.pdf" target="_blank">📄 Support élève PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/raw/refs/heads/main/activit%C3%A9%201/Cartes%20%C3%A0%20d%C3%A9coup%C3%A9es%20-%20activit%C3%A9%201%20.drawio.pdf" target="_blank">✂️ Cartes à découper</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%201/Support%20complet%20-%20activit%C3%A9%201%20.drawio" target="_blank">✏️ Fichier Draw.io</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="activity">
+    <div class="activity-top">
+      <div class="number">02</div>
+      <h3>Le grand réseau</h3>
+    </div>
+    <div class="tags">
+      <span class="tag">1re secondaire</span>
+      <span class="tag">50 minutes</span>
+      <span class="tag">Jeu de plateau</span>
+    </div>
+    <p><strong>Objectif :</strong> Utiliser adéquatement en contexte les termes connexion, routeur, réseau et adresse IP.</p>
+    <p>Cette activité est un jeu de plateau qui se joue en petits groupes de 4 à 5 élèves. Les élèves avancent sur le plateau en répondant aux différentes questions.</p>
+    <div class="resources">
+      <h4>Les ressources</h4>
+      <div class="links">
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio.pdf" target="_blank">📄 Plateau PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/plateau.drawio" target="_blank">✏️ Plateau modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/pions.stl" target="_blank">🧩 Pions 3D (STL)</a>
+        <a class="interactive" href="https://ladigitale.dev/digitools/des/" target="_blank">🎲 Dé virtuel</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/Guide%20enseignant.pdf" target="_blank">📄 Guide enseignant PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/Guide%20enseignant.odt" target="_blank">📝 Guide modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/R%C3%A8gle%20du%20jeu%20-%20Le%20grand%20r%C3%A9seau.pdf" target="_blank">📄 Règles PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/R%C3%A8gle%20du%20jeu%20-%20Le%20grand%20r%C3%A9seau.odt" target="_blank">📝 Règles modifiables</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="activity">
+    <div class="activity-top">
+      <div class="number">03</div>
+      <h3>Mon expérience, une découverte à partager</h3>
+    </div>
+    <div class="tags">
+      <span class="tag">6e primaire</span>
+      <span class="tag">60 à 120 minutes</span>
+      <span class="tag">Création de contenu</span>
+    </div>
+    <p><strong>Objectif :</strong> Créer un support numérique de présentation clair, structuré et illustré afin d'appuyer un discours oral et de transmettre des informations à un public.</p>
+    <p>À partir d'une consigne, les élèves réalisent une présentation sur une aventure vécue, dans le but d'apprendre quelque chose aux autres.</p>
+    <div class="resources">
+      <h4>Les ressources</h4>
+      <div class="links">
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Guide%20enseignant.pdf" target="_blank">📄 Guide enseignant PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Guide%20enseignant.odt" target="_blank">📝 Guide modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Consignes%20%C3%A9l%C3%A8ve%20.pdf" target="_blank">📄 Consignes élèves PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Consignes%20%C3%A9l%C3%A8ve%20.odt" target="_blank">📝 Consignes modifiables</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Grille%20d'%C3%A9valuation.pdf" target="_blank">📄 Grille d'évaluation PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Grille%20d'%C3%A9valuation.odt" target="_blank">📝 Grille modifiable</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="activity">
+    <div class="activity-top">
+      <div class="number">04</div>
+      <h3>Quel mot pour quelle situation ?</h3>
+    </div>
+    <div class="tags">
+      <span class="tag">6e primaire</span>
+      <span class="tag">50 minutes</span>
+      <span class="tag">Sécurité numérique</span>
+    </div>
+    <p><strong>Objectif :</strong> Associer une situation concrète au terme de sécurité numérique qui convient et justifier son choix avec le vocabulaire approprié.</p>
+    <p>Cette activité se déroule sur un site et nécessite donc un appareil numérique pour chaque élève ou groupe.</p>
+    <div class="resources">
+      <h4>Les ressources</h4>
+      <div class="links">
+        <a class="interactive" href="https://tinyurl.com/ymmcy6w8" target="_blank">🌐 Accéder à l'activité</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/guide%20enseignant.pdf" target="_blank">📄 Guide enseignant PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/guide%20enseignant.odt" target="_blank">📝 Guide modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/Correctif%20imprimable-%C3%A9l%C3%A8ve.pdf" target="_blank">📄 Correctif élève PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%204%20-%20quel%20mot%20pour%20quelle%20situation/Correctif%20imprimable-%C3%A9l%C3%A8ve.odt" target="_blank">📝 Correctif modifiable</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="activity">
+    <div class="activity-top">
+      <div class="number">05</div>
+      <h3>Le grand quiz de l'intelligence artificielle</h3>
+    </div>
+    <div class="tags">
+      <span class="tag">3e secondaire</span>
+      <span class="tag">50 minutes</span>
+      <span class="tag">Intelligence artificielle</span>
+    </div>
+    <p><strong>Objectif :</strong> Mobiliser les connaissances acquises durant le cours sur l'intelligence artificielle, reconnaître et expliquer différentes notions liées à son fonctionnement, à ses techniques et à ses limites, ainsi qu'identifier certains enjeux liés à son utilisation. Les élèves justifient oralement leurs réponses à l'aide du vocabulaire vu au cours.</p>
+    <p>L'activité se déroule autour d'un buzzer virtuel. Les élèves répondent aux questions et réinvestissent les notions abordées en classe.</p>
+    <div class="resources">
+      <h4>Les ressources</h4>
+      <div class="links">
+        <a class="interactive" href="https://digibuzzer.app/" target="_blank">🔔 Accéder à Digibuzzer</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Guide%20enseignant.pdf" target="_blank">📄 Guide enseignant PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Guide%20enseignant.odt" target="_blank">📝 Guide modifiable</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Correctif%20%C3%A9l%C3%A8ve.pdf" target="_blank">📄 Correctif élève PDF</a>
+        <a href="https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%205%20-%20Le%20grand%20quiz%20de%20l'IA/Correctif%20%C3%A9l%C3%A8ve.odt" target="_blank">📝 Correctif modifiable</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+</main>
+
+<footer id="licence">
+  <div class="eyebrow">Merci pour votre visite</div>
+  <h2>Et maintenant, à vous de jouer !</h2>
+  <p>
+    Merci d'avoir parcouru l'ensemble de mes cinq activités
+    pédagogiques numériques.
+  </p>
+  <p><strong>Autrice :</strong> Emma Demeuldre</p>
+  <p>
+    <strong>Licence :</strong> Creative Commons
+    Attribution – Pas d'utilisation commerciale –
+    Partage dans les mêmes conditions 4.0 International
+    (CC BY-NC-SA 4.0).
+  </p>
+  <p>
+    Ces activités peuvent être partagées et adaptées à condition
+    de citer leur autrice, de mentionner les modifications
+    éventuelles et de distribuer les adaptations sous la même
+    licence, sans usage commercial.
+  </p>
+  <p>
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank">
+      Consulter la licence complète
+    </a>
+  </p>
+</footer>
+
+</body>
+</html>
