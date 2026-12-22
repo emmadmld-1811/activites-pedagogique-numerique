@@ -79,9 +79,33 @@ Ensuite, vous trouverez ci-joint, les règles du jeu pour les élèves ainsi que
 [📝 Télécharger les règles du jeu – modifiable (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/Activit%C3%A9%202%20-%20Le%20grand%20r%C3%A9seau/R%C3%A8gle%20du%20jeu%20-%20Le%20grand%20r%C3%A9seau.odt)
 
 
+### 03. Mon expérience, une découverte à partager. 
 
+**Objectif:** À la fin de l'activité, l'élève sera capable de créer un support numérique de présentation clair, structuré et illustré, afin d'appuyer un discours oral et de transmettre des informations à un public.
 
+**Durée:** 60 à 120 minutes de création 
 
+**Public ciblé:** 6ème primaire 
+
+**Type d'activité:** Activité de réinvestissement sur la création de contenu. 
+
+Cette activité porte sur la création de contenu. 
+Sur base d'une consigne donnée, il est demandé de réaliser une présentation sur une aventure vécue ayant pour objectif d'apprendre quelque chose aux autres. 
+Voici le guide enseignant, qui explique plus précisément en quoi consiste l'activité ainsi que les consignes à faire part aux élèves. 
+
+[📄 Télécharger le guide enseignant – Mon expérience, une découverte à partager (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Guide%20enseignant.pdf)
+
+[📝 Modifier le guide enseignant – Mon expérience, une découverte à partager (ODT)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Guide%20enseignant.odt)
+
+[📄 Télécharger les consignes élèves – Mon expérience, une découverte à partager (PDF)](https://github.com/emmadmld-1811/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Consignes%20%C3%A9l%C3%A8ve%20.pdf)
+
+[📝 Modifier les consignes élèves – Mon expérience, une découverte à partager (ODT)](https://github.com/emmadmld-1811/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Consignes%20%C3%A9l%C3%A8ve%20.odt)
+
+Ensuite, vous pouvez également trouver ci-joint une grille d'évaluation adaptée à la tâche demandée. 
+
+[📄 Télécharger la grille d'évaluation – Mon expérience, une découverte à partager (PDF)](https://github.com/emmadmld-1811/activites-pedagogique-numerique/blob/main/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Grille%20d'%C3%A9valuation.pdf)
+
+[📝 Modifier la grille d'évaluation – Mon expérience, une découverte à partager (ODT)](https://github.com/emmadmld-1811/activit%C3%A9%203%20-%20Mon%20exp%C3%A9rience%2C%20une%20d%C3%A9couverte%20%C3%A0%20partager/Grille%20d'%C3%A9valuation.odt)
 
 
 
