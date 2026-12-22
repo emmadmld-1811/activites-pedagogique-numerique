@@ -166,6 +166,9 @@ Ensuite, voici le correctif, la trace à donner aux élèves afin de garder une 
 
 
 
+
+
+
 MERCI d'avoir parcourus l'ensemble de mes cinq activités. 
 
 
